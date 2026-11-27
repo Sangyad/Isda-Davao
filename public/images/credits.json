@@ -1,0 +1,182 @@
+{
+  "species": "Chanos chanos",
+  "image_url": "/images/chanos_chanos.jpg",
+  "artist": "Elisabeth Morcel",
+  "license": "CC BY-SA 4.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chanos_chanos.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attributionRequired": true
+},
+{
+  "species": "Auxis thazard",
+  "image_url": "/images/auxis_thazard.jpg",
+  "artist": "Shrumster",
+  "license": "CC BY-SA 3.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Auxis_thazard_and_Selar_crumenopthalmus_by_Shrumster.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "attributionRequired": true
+},
+{
+  "species": "Decapterus macrosoma",
+  "image_url": "/images/decapterus_macrosoma.png",
+  "artist": "Draganać",
+  "license": "CC BY 3.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Decapterus_koheru_(koheru).jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "attributionRequired": true
+},
+{
+  "species": "Rastrelliger kanagurta",
+  "image_url": "/images/rastrelliger_kanagurta.jpg",
+  "artist": "Jean-Lou Justine",
+  "license": "CC BY-SA 4.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rastrelliger_kanagurta_JNC2855.JPG",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attributionRequired": true
+},
+{
+  "species": "Epinephelus coioides",
+  "image_url": "/images/epinephelus_coioides.jpg",
+  "artist": "Sahat Ratmuangkhwang",
+  "license": "CC BY 3.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Epinephelus_coioides_Thailand.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "attributionRequired": true
+},
+{
+  "species": "Lutjanus boutton",
+  "image_url": "/images/lutjanus_boutton__01.jpg",
+  "artist": "Unknown (iNaturalist observation)",
+  "license": "CC BY-NC",
+  "descriptionUrl": "https://www.inaturalist.org/observations/9554788",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/3.0",
+  "attributionRequired": true,
+  "attributionNote": "Krkzv, observed May 30 2011, Tulamben, Bali"
+},
+{
+  "species": "Siganus guttatus",
+  "image_url": "/images/siganus_guttatus.jpg",
+  "artist": "Elias Levy",
+  "license": "CC BY 2.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Siganus_guttatus_Golden_Rabbitfish.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "attributionRequired": true
+},
+{
+  "species": "Siganus argenteus",
+  "image_url": "/images/siganus_argenteus.jpg",
+  "artist": "Andy A. Lewis / Lizard Island Research Station",
+  "license": "CC BY 3.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Siganus_argenteus,_Lizard.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "attributionRequired": true
+},
+{
+  "species": "Xiphias gladius",
+  "image_url": "/images/xiphias_gladius.jpg",
+  "artist": "Naturalis Biodiversity Center",
+  "license": "CC0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiphias_gladius_Linnaeus,_1758_2599925021.jpg",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false
+},
+{
+  "species": "Thunnus albacares",
+  "image_url": "/images/thunnus_albacares.png",
+  "artist": "Unknown author",
+  "license": "Public domain",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Thunnus_albacares.png",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false
+},
+{
+  "species": "Rhincodon typus",
+  "image_url": "/images/rhincodon_typus.jpg",
+  "artist": "Abe Khao Lak",
+  "license": "CC BY-SA 4.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attributionRequired": true
+},
+{
+  "species": "Carcharhinus melanopterus",
+  "image_url": "/images/carcharhinus_melanopterus.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Blacktip_reef_shark_(Carcharhinus_melanopterus)_Moorea.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attributionRequired": true
+},
+{
+  "species": "Channa striata",
+  "image_url": "/images/channa_striata.jpg",
+  "artist": "Wie146",
+  "license": "CC BY-SA 3.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Gabus_070909_0074_rwg.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "attributionRequired": true
+},
+{
+  "species": "Oreochromis niloticus",
+  "image_url": "/images/oreochromis_niloticus.jpg",
+  "artist": "Germano Roberto Schüür",
+  "license": "CC BY-SA 4.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Til%C3%A1pia_ou_Sarotherodon_niloticus_2.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attributionRequired": true
+},
+{
+  "species": "Clarias batrachus",
+  "image_url": "/images/clarias_batrachus.jpg",
+  "artist": "Mistvan",
+  "license": "CC BY-SA 3.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Clarias_batrachus-ZOO.Brno.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "attributionRequired": true
+},
+{
+  "species": "Leiognathus equulus",
+  "image_url": "/images/leiognathus_equulus.png",
+  "artist": "Sahat Ratmuangkhwang",
+  "license": "CC BY 3.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:L._equulus.png",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "attributionRequired": true
+},
+{
+  "species": "Scatophagus argus",
+  "image_url": "/images/scatophagus_argus.jpg",
+  "artist": "Fokko Toelstede (Wikipedia user "Nyks")",
+  "license": "CC BY-SA 3.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Scatophagus_argus.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "attributionRequired": true
+},
+{
+  "species": "Anguilla marmorata",
+  "image_url": "/images/anguilla_marmorata.jpg",
+  "artist": "ふうけ",
+  "license": "CC BY-SA 3.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Oounagi070224.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "attributionRequired": true
+},
+{
+  "species": "Nemipterus japonicus",
+  "image_url": "/images/nemipterus_japonicus.png",
+  "artist": "Hamid Badar Osmany",
+  "license": "CC BY-SA 3.0",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Nemipterus_japonicus_Pakistan.png",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "attributionRequired": true
+},
+{
+  "species": "Scomberomorus commerson",
+  "image_url": "/images/scomberomorus_commerson.jpg",
+  "artist": "?",
+  "license": "Public domain",
+  "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sccom_u0.gif",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "artistNote": "Bell Museum illustration - exact author unknown"
+}

@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Isda Davao — Fishes of Davao City & the Davao Gulf</title>
+  <meta name="description" content="A field guide and database of fishes found in Davao City and the Davao Gulf — local names, scientific names, habitat and conservation status." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b4f5c'/%3E%3Cpath d='M7 16c3-4 7-6 11-5 3 .7 5 2.5 7 5-2 2.5-4 4.3-7 5-4 1-8-1-11-5z' fill='%23f4b942'/%3E%3Cpath d='M7 16l-3-3v6l3-3z' fill='%23f4b942'/%3E%3Ccircle cx='12' cy='14.5' r='1.2' fill='%230b4f5c'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Isda Davao home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M8 24c5-7 12-10 19-8.5 4.8 1 8.6 4 12 8.5-3.4 4.5-7.2 7.5-12 8.5C20 34 13 31 8 24Z" fill="currentColor"/><path d="M8 24 3 19v10l5-5Z" fill="currentColor"/><circle cx="16" cy="21.5" r="2" fill="#fff"/><path d="M22 16c2-3 6-4 9-3" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>Isda Davao</strong>
+        <small>Fish of the Davao Gulf</small>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#database">Database</a>
+      <a href="#about">About</a>
+      <button class="btn btn-primary" id="addBtn" type="button">
+        <span aria-hidden="true">+</span> Add a fish
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow"><span class="dot"></span> Field guide · Davao City, Philippines</p>
+      <h1>Fishes of the<br /><em>Davao Gulf</em></h1>
+      <p class="lede">
+        From bangus in the mangroves to butanding in the deep — explore the species
+        that feed Davao’s markets, reefs and rivers.
+      </p>
+
+      <dl class="hero-stats" id="stats" aria-label="Database summary">
+        <div><dt>Species</dt><dd id="statSpecies">—</dd></div>
+        <div><dt>Habitats</dt><dd id="statHabitats">—</dd></div>
+        <div><dt>Families</dt><dd id="statFamilies">—</dd></div>
+        <div><dt>Edible</dt><dd id="statEdible">—</dd></div>
+      </dl>
+
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search" type="search" placeholder="Search local name, common name, or scientific name…" autocomplete="off" aria-label="Search fishes" />
+        <kbd aria-hidden="true">/</kbd>
+      </div>
+    </section>
+
+    <section class="database" id="database">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">The database</p>
+          <h2>Know your isda</h2>
+        </div>
+        <label class="sort-control">
+          <span>Sort by</span>
+          <select id="sort">
+            <option value="name">Local name (A–Z)</option>
+            <option value="largest">Largest first</option>
+            <option value="smallest">Smallest first</option>
+            <option value="newest">Recently added</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="Filter by habitat"></div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+      <div class="grid" id="grid"></div>
+
+      <div class="empty" id="empty" hidden>
+        <span class="empty-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M8 24c5-7 12-10 19-8.5 4.8 1 8.6 4 12 8.5-3.4 4.5-7.2 7.5-12 8.5C20 34 13 31 8 24Z" fill="currentColor"/><path d="M8 24 3 19v10l5-5Z" fill="currentColor"/><circle cx="16" cy="21.5" r="2" fill="#fff"/><path d="M22 16c2-3 6-4 9-3" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </span>
+        <h3>No fish found</h3>
+        <p>Try a different name or habitat — or add the species yourself.</p>
+        <button class="btn btn-primary" type="button" data-action="add">Add a fish</button>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">About this guide</p>
+          <h2>A small window into the gulf</h2>
+        </div>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <span class="about-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M2 9c2 0 2-2.5 4.5-2.5S9 9 11 9s2-2.5 4.5-2.5S18 9 20 9" />
+              <path d="M2 15c2 0 2-2.5 4.5-2.5S9 15 11 15s2-2.5 4.5-2.5S18 15 20 15" opacity=".55" />
+            </svg>
+          </span>
+          <h3>The Davao Gulf</h3>
+          <p>
+            A deep, sheltered gulf in the heart of the Coral Triangle, bordered by
+            Davao City, Davao del Norte, Davao de Oro, Davao Oriental and Davao del Sur.
+            Its reefs, seagrass beds and mangroves support one of Mindanao’s busiest
+            small-scale fisheries.
+          </p>
+        </article>
+        <article class="about-card">
+          <span class="about-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3.5 12.5V5a1.5 1.5 0 0 1 1.5-1.5h6l8 8-7.5 7.5-8-8Z" />
+              <circle cx="8" cy="8" r="1.3" />
+            </svg>
+          </span>
+          <h3>Many names, one fish</h3>
+          <p>
+            Market names change from town to town: <em>lapu-lapu</em>, <em>pugapo</em>
+            and <em>grouper</em> can point to the same animal. This guide pairs local
+            names with scientific names so the records stay unambiguous.
+          </p>
+        </article>
+        <article class="about-card">
+          <span class="about-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4.5h6a3 3 0 0 1 3 3V20a2.4 2.4 0 0 0-2.4-2.4H4V4.5Z" />
+              <path d="M20 4.5h-4a3 3 0 0 0-3 3V20a2.4 2.4 0 0 1 2.4-2.4H20V4.5Z" />
+            </svg>
+          </span>
+          <h3>Data notes</h3>
+          <p>
+            Entries are compiled from FishBase, the IUCN Red List and BFAR references,
+            with notes on where each species shows up around Davao. Local names and
+            sizes vary — treat this as a starting point, not a taxonomic authority.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Isda Davao</strong> — a small field-guide database built with Node.js and SQLite.</p>
+    <p class="fineprint">Local names vary across Mindanao. Conservation status follows the IUCN Red List.</p>
+  </footer>
+
+  <dialog id="detailDialog" class="sheet detail-sheet" aria-label="Fish details">
+    <div id="detailContent"></div>
+  </dialog>
+
+  <dialog id="editorDialog" class="sheet editor-sheet" aria-label="Fish editor">
+    <form id="fishForm" novalidate>
+      <header class="sheet-head">
+        <div>
+          <p class="eyebrow" id="formEyebrow">New record</p>
+          <h2 id="formTitle">Add a fish</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close aria-label="Close">✕</button>
+      </header>
+
+      <div class="form-body">
+        <div class="field-row">
+          <label class="field">
+            <span>Local name <em>e.g. Bangus</em></span>
+            <input name="local_name" maxlength="120" placeholder="Bangus" />
+          </label>
+          <label class="field">
+            <span>Common name <b>*</b></span>
+            <input name="common_name" maxlength="120" placeholder="Milkfish" required />
+            <small class="error" data-error="common_name"></small>
+          </label>
+        </div>
+
+        <div class="field-row">
+          <label class="field">
+            <span>Scientific name <b>*</b></span>
+            <input name="scientific_name" maxlength="160" placeholder="Chanos chanos" required />
+            <small class="error" data-error="scientific_name"></small>
+          </label>
+          <label class="field">
+            <span>Family</span>
+            <input name="family" maxlength="120" placeholder="Chanidae" />
+          </label>
+        </div>
+
+        <div class="field-row">
+          <label class="field">
+            <span>Habitat</span>
+            <select name="habitat_id" id="habitatSelect">
+              <option value="">— Not specified —</option>
+            </select>
+            <small class="error" data-error="habitat_id"></small>
+          </label>
+          <label class="field">
+            <span>IUCN status</span>
+            <select name="iucn_status">
+              <option value="LC">LC — Least concern</option>
+              <option value="NT">NT — Near threatened</option>
+              <option value="VU">VU — Vulnerable</option>
+              <option value="EN">EN — Endangered</option>
+              <option value="CR">CR — Critically endangered</option>
+              <option value="DD">DD — Data deficient</option>
+              <option value="NE">NE — Not evaluated</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="field-row three">
+          <label class="field">
+            <span>Max length <em>cm</em></span>
+            <input name="max_length_cm" type="number" min="0" max="3000" step="0.1" placeholder="180" />
+          </label>
+          <label class="field">
+            <span>Depth from <em>m</em></span>
+            <input name="depth_min_m" type="number" min="0" max="2000" step="1" placeholder="0" />
+          </label>
+          <label class="field">
+            <span>Depth to <em>m</em></span>
+            <input name="depth_max_m" type="number" min="0" max="2000" step="1" placeholder="30" />
+            <small class="error" data-error="depth_max_m"></small>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Diet</span>
+          <input name="diet" maxlength="240" placeholder="Algae, plankton, small invertebrates" />
+        </label>
+
+        <label class="field">
+          <span>Where it shows up around Davao</span>
+          <input name="habitat_note" maxlength="600" placeholder="Grown in brackish ponds around the gulf coast…" />
+        </label>
+
+        <label class="field">
+          <span>Description</span>
+          <textarea name="description" rows="4" maxlength="2000" placeholder="A few notes about the species…"></textarea>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" name="edible" checked />
+          <span>Commonly eaten / sold as food</span>
+        </label>
+      </div>
+
+      <footer class="sheet-foot">
+        <p class="form-status" id="formStatus" role="status"></p>
+        <div class="foot-actions">
+          <button class="btn btn-ghost" type="button" data-close>Cancel</button>
+          <button class="btn btn-primary" type="submit" id="saveBtn">Save fish</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

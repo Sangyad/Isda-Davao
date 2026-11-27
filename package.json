@@ -1,0 +1,14 @@
+{
+  "name": "davao-fish-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A simple web database of fishes found in Davao City and the Davao Gulf.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
